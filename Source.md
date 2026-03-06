@@ -18,5 +18,9 @@ FluidEvents.source(event => {
     if (block.getId() === 'minecraft:lava') {
         event.allow()
     }
+
+    if (block.getId() === 'minecraft:water') {
+        event.deny()
+    }
 })
 ```
